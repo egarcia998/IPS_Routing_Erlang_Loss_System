@@ -1,0 +1,7 @@
+# Runtime dependencies for the notebook.
+# These pins work on Python 3.10, 3.11, 3.12, and 3.13.
+numpy==2.2.6
+matplotlib==3.9.4
+
+# Kernel used by VS Codium's / VS Code's Jupyter extension.
+ipykernel==6.29.5
